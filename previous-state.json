@@ -1,4 +1,9 @@
 {
-  "availableSlots": [],
-  "lastChecked": "2026-12-28T01:43:09.361Z"
+  "availableSlots": [
+    {
+      "date": "Monday, January 11, 2027",
+      "time": "7:00pm"
+    }
+  ],
+  "lastChecked": "2026-12-28T09:48:02.683Z"
 }
